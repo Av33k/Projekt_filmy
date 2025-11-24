@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Lista filmów</title>
+</h:head>
+<h:body>
+
+<h1>Lista filmów</h1>
+
+<h:dataTable value="#{filmCtrl.filmList}" var="f" border="1">
+    <h:column>
+        <f:facet name="header">ID</f:facet>
+        #{f.id}
+    </h:column>
+
+    <h:column>
+        <f:facet name="header">Tytuł</f:facet>
+        #{f.tytul}
+    </h:column>
+
+    <h:column>
+        <f:facet name="header">Rok</f:facet>
+        #{f.rok_wydania}
+    </h:column>
+</h:dataTable>
+
+</h:body>
+</html>
